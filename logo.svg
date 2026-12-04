@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 100" fill="none">
+  <defs>
+    <!-- Gradients -->
+    <linearGradient id="primaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#FCD34D" />
+    </linearGradient>
+    <linearGradient id="capGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.4"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Filters -->
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+    <filter id="shadowFilter" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E1B4B" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+
+  <!-- Ambient Glow Behind Icon -->
+  <circle cx="50" cy="50" r="36" fill="url(#glowGrad)" filter="url(#softGlow)"/>
+
+  <!-- Iconic Mark (Cap + Geometric L & H Wings + Star) -->
+  <g class="logo-icon-group" filter="url(#shadowFilter)">
+    <!-- Graduation Cap Top Rhombus -->
+    <polygon points="50,16 80,31 50,45 20,31" fill="url(#capGrad)"/>
+    <polygon points="50,18 76,31 50,43 24,31" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+
+    <!-- Tassel Ribbon & Dot -->
+    <path d="M72,35 Q78,44 76,52" fill="none" stroke="url(#accentGrad)" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="76" cy="54" r="3" fill="#F59E0B"/>
+
+    <!-- Modern Ribbon Left 'L' Fold -->
+    <path d="M26,38 L38,44 L38,68 L50,74 L50,83 L26,71 Z" fill="url(#primaryGrad)"/>
+
+    <!-- Modern Ribbon Right 'H' & Book Upward Fold -->
+    <path d="M74,38 L62,44 L62,68 L50,74 L50,83 L74,71 Z" fill="#1E40AF"/>
+    <path d="M42,55 L58,55 L58,63 L42,63 Z" fill="url(#accentGrad)"/>
+
+    <!-- Central Radiant Sparkle / Star of Knowledge -->
+    <path d="M50,22 L52,28 L58,30 L52,32 L50,38 L48,32 L42,30 L48,28 Z" fill="url(#accentGrad)"/>
+  </g>
+
+  <!-- Typography: LearnyHub -->
+  <g class="logo-text-group" transform="translate(100, 62)">
+    <text x="0" y="0" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="34" font-weight="800" letter-spacing="-0.03em" fill="#0F172A">
+      Learny<tspan fill="url(#primaryGrad)">Hub</tspan>
+    </text>
+    <!-- Subtle Tagline / Badge -->
+    <rect x="180" y="-23" width="46" height="18" rx="9" fill="url(#accentGrad)"/>
+    <text x="203" y="-11" font-family="'Plus Jakarta Sans', -apple-system, sans-serif" font-size="10" font-weight="800" letter-spacing="0.05em" fill="#78350F" text-anchor="middle">PRO</text>
+    <text x="2" y="18" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.12em" fill="#64748B">
+      EDUCACIÓN PROFESIONAL
+    </text>
+  </g>
+</svg>

@@ -1,0 +1,1924 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnyHub — Habilidades Profesionales de Alta Demanda</title>
+  <meta name="description"
+    content="Aprende programación, marketing, análisis de datos, diseño y negocios con cursos prácticos, mentoría y certificados verificables.">
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!-- ================= TOP ANNOUNCEMENT BAR ================= -->
+  <aside class="top-banner" id="topBanner" aria-label="Promoción especial">
+    <span><span class="badge">Especial 2026</span> 🔥 <strong>20% de descuento</strong> en todos los cursos y
+      suscripciones con el cupón <code
+        style="background:rgba(255,255,255,0.25); padding:1px 6px; border-radius:4px;">LEARNY20</code></span>
+    <button class="top-banner-btn" id="applyPromoBannerBtn" aria-label="Aplicar cupón de descuento">
+      Aplicar cupón ✨
+    </button>
+  </aside>
+
+  <!-- ================= HEADER & NAV ================= -->
+  <header id="mainHeader">
+    <div class="wrap nav">
+
+      <!-- Interactive 3D Brand Logo -->
+      <a href="index.html" class="brand-logo-container" id="brandLogo" title="LearnyHub — Inicio">
+        <div class="brand-logo-mark" id="logoIconMark">
+          <span class="pulse-ring"></span>
+          <svg class="logo-svg" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="navPrimaryGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#4F46E5" />
+                <stop offset="50%" stop-color="#2563EB" />
+                <stop offset="100%" stop-color="#06B6D4" />
+              </linearGradient>
+              <linearGradient id="navAccentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#F59E0B" />
+                <stop offset="100%" stop-color="#FCD34D" />
+              </linearGradient>
+              <filter id="logoShine">
+                <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#4F46E5" flood-opacity="0.3" />
+              </filter>
+            </defs>
+            <circle cx="50" cy="50" r="46" fill="rgba(79, 70, 229, 0.08)" />
+            <!-- Cap Top -->
+            <polygon points="50,18 82,34 50,48 18,34" fill="url(#navPrimaryGrad)" filter="url(#logoShine)" />
+            <polygon points="50,20 78,34 50,46 22,34" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+            <!-- Cap Tassel Ribbon -->
+            <path d="M74,38 Q80,48 78,56" stroke="url(#navAccentGrad)" stroke-width="3" stroke-linecap="round"
+              fill="none" />
+            <circle cx="78" cy="58" r="3.5" fill="#F59E0B" />
+            <!-- Book / Modern Wings (LH initials) -->
+            <path d="M26,42 L38,48 L38,72 L50,78 L50,86 L26,74 Z" fill="url(#navPrimaryGrad)" />
+            <path d="M74,42 L62,48 L62,72 L50,78 L50,86 L74,74 Z" fill="#1E40AF" />
+            <path d="M42,58 L58,58 L58,66 L42,66 Z" fill="url(#navAccentGrad)" />
+            <!-- Golden Apex Spark -->
+            <path d="M50,24 L52,30 L58,32 L52,34 L50,40 L48,34 L42,32 L48,30 Z" fill="url(#navAccentGrad)" />
+          </svg>
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-title">Learny<span class="gradient-hub">Hub</span> <span
+              class="brand-badge">PRO</span></span>
+          <span class="brand-subtitle">Educación Práctica</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="links">
+        <a href="#catalogo" class="nav-link">Cursos</a>
+        <a href="#buscador-rutas" class="nav-link">Ruta personalizada</a>
+        <a href="#como-funciona" class="nav-link">Metodología</a>
+        <a href="#precios" class="nav-link">Planes</a>
+        <a href="#certificados" class="nav-link">Verificar Certificado</a>
+        <a href="#nosotros" class="nav-link">Nosotros</a>
+      </nav>
+
+      <!-- Nav Actions -->
+      <div class="nav-actions">
+        <!-- Dark / Light Mode Toggle Button -->
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema claro u oscuro"
+          title="Cambiar tema">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <!-- Cart Button -->
+        <button class="cart-btn" id="openCartBtn" aria-label="Ver carrito de compras">
+          <div class="cart-icon-wrap">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"></circle>
+              <circle cx="20" cy="21" r="1"></circle>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+          </div>
+          <span>Carrito</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-toggle" id="mobileMenuBtn" aria-label="Abrir menú móvil">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-menu-drawer" id="mobileDrawer">
+    <div class="mobile-menu-panel">
+      <button class="mobile-menu-close" id="closeMobileDrawerBtn" aria-label="Cerrar menú">&times;</button>
+      <div class="mobile-menu-links">
+        <a href="#catalogo" class="mobile-nav-link">Catálogo de Cursos</a>
+        <a href="#buscador-rutas" class="mobile-nav-link">Test de Carrera Ideal</a>
+        <a href="#como-funciona" class="mobile-nav-link">Cómo Funciona</a>
+        <a href="#precios" class="mobile-nav-link">Planes y Precios</a>
+        <a href="#certificados" class="mobile-nav-link">Verificar Certificado</a>
+        <a href="#nosotros" class="mobile-nav-link">Sobre Nosotros</a>
+        <a href="trabaja-con-nosotros.html">Vacantes / Empleos</a>
+        <a href="contacto.html">Soporte y Contacto</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-tag" id="liveStudentsPill">
+          <span class="dot"></span>
+          <span><b>12,480+</b> profesionales aprendiendo hoy</span>
+          <span>⚡</span>
+        </div>
+
+        <h1>Aprende habilidades que <span class="highlight">multiplican tu sueldo</span> y se pagan solas.</h1>
+        <p class="lead">Cursos cortos, hiper-prácticos y guiados por expertos activos de la industria tech y de
+          negocios. Desarrolla proyectos reales para tu portafolio desde la primera semana.</p>
+
+        <div class="hero-cta">
+          <a href="#catalogo" class="btn btn-primary btn-glow">
+            Explorar catálogo 🚀
+          </a>
+          <button class="btn btn-outline" onclick="scrollToQuiz()">
+            <span>🎯</span> Descubrir mi curso ideal
+          </button>
+        </div>
+
+        <div class="hero-social-proof">
+          <div class="avatar-stack">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=faces"
+              alt="Estudiante LearnyHub">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=faces"
+              alt="Estudiante LearnyHub">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=faces"
+              alt="Estudiante LearnyHub">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces"
+              alt="Estudiante LearnyHub">
+          </div>
+          <div class="social-proof-text">
+            <b>4.9/5 estrellas</b> basado en <strong>3,400+ reseñas</strong> verificadas
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <b id="counterCourses">38</b>
+            <span>Cursos de alta demanda</span>
+          </div>
+          <div class="stat-item">
+            <b id="counterStudents">12.4k+</b>
+            <span>Graduados activos</span>
+          </div>
+          <div class="stat-item">
+            <b id="counterSatisfaction">98.4%</b>
+            <span>Tasa de empleabilidad</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Multi-Track Career Roadmap Simulator -->
+      <div class="path-card-interactive" id="roadmapWidget">
+        <div class="path-header">
+          <div>
+            <span class="path-badge">Ruta Guiada Interactiva</span>
+            <h3 style="font-size:1.15rem; margin-top:4px;" id="roadmapTitle">Marketing Digital & Performance</h3>
+          </div>
+          <span style="font-size:0.8rem; color:var(--text-soft); font-family:var(--font-mono);">4 Semanas</span>
+        </div>
+
+        <!-- Track Tabs -->
+        <div class="track-tabs" id="trackTabs">
+          <button class="track-tab-btn active" data-track="marketing">📱 Marketing Ads</button>
+          <button class="track-tab-btn" data-track="python">💻 Python & IA</button>
+          <button class="track-tab-btn" data-track="excel">📊 Excel & BI</button>
+          <button class="track-tab-btn" data-track="design">🎨 UI/UX Design</button>
+        </div>
+
+        <!-- Roadmap Content Container -->
+        <div class="track-rows-container" id="trackRowsContainer">
+          <!-- Injected via JavaScript -->
+        </div>
+
+        <div
+          style="margin-top:16px; display:flex; justify-content:space-between; align-items:center; padding-top:12px; border-top:1px solid var(--border);">
+          <span style="font-size:0.8rem; color:var(--text-soft);">Haz clic en cada semana para ver detalles 👆</span>
+          <button class="btn btn-sm btn-primary" id="enrollTrackBtn">Inscribirme a esta ruta</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTERACTIVE COURSE FINDER QUIZ ================= -->
+  <section class="section" id="buscador-rutas">
+    <div class="wrap">
+      <div class="finder-card">
+        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:16px;">
+          <div>
+            <span class="path-badge">Orientador Inteligente</span>
+            <h2 style="margin-top:8px;">¿No estás seguro de por dónde empezar?</h2>
+            <p style="color:var(--text-muted); margin-top:6px;">Responde 3 preguntas y nuestro recomendador te dirá
+              exactamente qué curso te dará resultados más rápidos.</p>
+          </div>
+          <div
+            style="font-family:var(--font-mono); font-size:0.85rem; font-weight:700; color:var(--primary); background:var(--primary-light); padding:6px 14px; border-radius:var(--radius-full);">
+            Paso <span id="quizStepNumber">1</span> de 3
+          </div>
+        </div>
+
+        <div class="quiz-steps-container">
+          <!-- Step 1 -->
+          <div class="quiz-step active" id="quizStep1">
+            <h4 class="quiz-question-title">1. ¿Cuál es tu objetivo profesional principal en este momento?</h4>
+            <div class="quiz-options-grid">
+              <div class="quiz-option-card"
+                onclick="selectQuizOption(1, 'salario', 'Quiero un ascenso o aumentar mis ingresos')">
+                <b>🚀 Aumentar ingresos</b>
+                <span>Habilidades cotizadas para negociar aumentos o postular a cargos senior.</span>
+              </div>
+              <div class="quiz-option-card"
+                onclick="selectQuizOption(1, 'carrera', 'Quiero cambiar de carrera hacia el sector tech')">
+                <b>🔄 Cambio de carrera</b>
+                <span>Aprender una nueva disciplina desde cero sin necesidad de título universitario.</span>
+              </div>
+              <div class="quiz-option-card"
+                onclick="selectQuizOption(1, 'emprender', 'Tengo o quiero lanzar un negocio propio')">
+                <b>💼 Emprender / Freelance</b>
+                <span>Aprender ventas digitales, finanzas y automatización para tu negocio.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="quiz-step" id="quizStep2">
+            <h4 class="quiz-question-title">2. ¿Cuánto tiempo real puedes dedicar cada semana?</h4>
+            <div class="quiz-options-grid">
+              <div class="quiz-option-card" onclick="selectQuizOption(2, '2-4h', '2 a 4 horas por semana')">
+                <b>⏳ 2 a 4 horas / sem</b>
+                <span>Micro-aprendizaje a tu propio ritmo los fines de semana.</span>
+              </div>
+              <div class="quiz-option-card" onclick="selectQuizOption(2, '5-8h', '5 a 8 horas por semana')">
+                <b>⚡ 5 a 8 horas / sem</b>
+                <span>Régimen equilibrado con proyectos prácticos semanales.</span>
+              </div>
+              <div class="quiz-option-card" onclick="selectQuizOption(2, '10h+', 'Más de 10 horas por semana')">
+                <b>🔥 10+ horas / sem</b>
+                <span>Aceleración intensiva para graduarte en menos de 30 días.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="quiz-step" id="quizStep3">
+            <h4 class="quiz-question-title">3. ¿Qué área de conocimiento te apasiona más?</h4>
+            <div class="quiz-options-grid">
+              <div class="quiz-option-card" onclick="selectQuizOption(3, 'tecnologia', 'Tecnología & Programación')">
+                <b>💻 Tecnología & Código</b>
+                <span>Python, bases de datos y algoritmos de inteligencia artificial.</span>
+              </div>
+              <div class="quiz-option-card" onclick="selectQuizOption(3, 'negocios', 'Marketing & Negocios')">
+                <b>📈 Crecimiento & Ventas</b>
+                <span>Marketing digital, publicidad pagada y finanzas prácticas.</span>
+              </div>
+              <div class="quiz-option-card" onclick="selectQuizOption(3, 'creatividad', 'Diseño & Creatividad')">
+                <b>🎨 Creatividad Visual</b>
+                <span>Diseño gráfico con Canva, Photoshop e identidad de marcas.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Result Card -->
+          <div class="quiz-result-box" id="quizResultBox">
+            <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+              <div>
+                <span class="path-badge" style="background:var(--success-light); color:var(--success);">✅ Tu Match Ideal
+                  del 99%</span>
+                <h3 style="font-size:1.4rem; margin-top:8px;" id="quizRecommendedTitle">Programación desde Cero con
+                  Python</h3>
+                <p style="color:var(--text-muted); max-width:60ch; margin-top:6px;" id="quizRecommendedDesc">
+                  Basado en tus respuestas, este curso te dará el mayor retorno sobre inversión y te permitirá construir
+                  tu primer portafolio en tiempo récord.
+                </p>
+              </div>
+              <div style="display:flex; gap:10px;">
+                <button class="btn btn-outline" onclick="resetQuiz()">Repetir test</button>
+                <button class="btn btn-primary" id="quizAddToCartBtn">Inscribirme ahora con 20% OFF</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= COURSE CATALOG ================= -->
+  <section class="section" id="catalogo">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Catálogo de Cursos Profesionales</h2>
+          <p>Materias prácticas diseñadas con proyectos reales, acceso de por vida, recursos descargables y certificado
+            verificable.</p>
+        </div>
+        <div class="section-num" id="catalogCountBadge">8 cursos disponibles</div>
+      </div>
+
+      <!-- Interactive Search, Filters & Sorting -->
+      <div class="catalog-controls">
+        <div class="catalog-search-bar">
+          <div class="search-input-wrap">
+            <span class="search-icon">🔍</span>
+            <input type="text" id="courseSearchInput"
+              placeholder="Buscar por tema, software o habilidad (ej. Python, Excel, Ads, Canva...)"
+              aria-label="Buscar cursos">
+            <button class="search-clear-btn" id="searchClearBtn" aria-label="Limpiar búsqueda">&times;</button>
+          </div>
+          <select class="catalog-sort-select" id="courseSortSelect" aria-label="Ordenar cursos">
+            <option value="popular">Más populares</option>
+            <option value="price-asc">Menor precio</option>
+            <option value="price-desc">Mayor precio</option>
+            <option value="duration">Más horas de contenido</option>
+          </select>
+        </div>
+
+        <div class="filters-wrapper">
+          <div class="filters" id="categoryFilters">
+            <button class="filter-chip active" data-cat="todos">
+              Todos <span class="chip-count" id="count-todos">8</span>
+            </button>
+            <button class="filter-chip" data-cat="tecnologia">
+              💻 Tecnología <span class="chip-count" id="count-tecnologia">2</span>
+            </button>
+            <button class="filter-chip" data-cat="negocios">
+              📈 Negocios <span class="chip-count" id="count-negocios">3</span>
+            </button>
+            <button class="filter-chip" data-cat="creatividad">
+              🎨 Creatividad <span class="chip-count" id="count-creatividad">2</span>
+            </button>
+            <button class="filter-chip" data-cat="idiomas">
+              🗣️ Idiomas <span class="chip-count" id="count-idiomas">1</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Course Cards Grid -->
+      <div class="course-grid" id="courseGrid">
+        <!-- Rendered via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= METHODOLOGY: HOW IT WORKS ================= -->
+  <section class="section" id="como-funciona"
+    style="background:var(--surface-alt); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Cómo funciona la metodología LearnyHub</h2>
+          <p>Un sistema de 4 pasos diseñado para eliminar la frustración y maximizar la retención práctica.</p>
+        </div>
+        <div class="section-num">Metodología Ágil</div>
+      </div>
+      <div class="steps">
+        <div class="step-card">
+          <span class="step-number">01</span>
+          <h4>Eliges tu meta profesional</h4>
+          <p>Inscríbete a un curso individual con pago único o activa tu suscripción mensual/anual para acceso total e
+            ilimitado.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">02</span>
+          <h4>Pago seguro e instantáneo</h4>
+          <p>Paga con tarjeta, PayPal o transferencia bancaria local con cifrado SSL de 256 bits y garantía de reembolso
+            de 7 días.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">03</span>
+          <h4>Aprende con proyectos reales</h4>
+          <p>Clases directas al grano, sin rodeos teóricos innecesarios. Desarrolla código, campañas y hojas de cálculo
+            listas para tu trabajo.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-number">04</span>
+          <h4>Certificación y validación</h4>
+          <p>Obtén un certificado digital con código QR de verificación instantánea para compartir en tu perfil de
+            LinkedIn y CV.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PRICING SECTION ================= -->
+  <section class="section" id="precios">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; flex-direction:column; align-items:center;">
+        <div>
+          <h2>Planes transparentes, sin sorpresas</h2>
+          <p style="margin:8px auto 0; max-width:58ch;">Invierte en tu futuro con tarifas accesibles diseñadas para el
+            mercado latinoamericano. Cancela en cualquier momento.</p>
+        </div>
+      </div>
+
+      <!-- Interactive Billing Toggle -->
+      <div class="pricing-toggle-wrap">
+        <span style="font-weight:600; font-size:0.92rem; color:var(--text-muted);" id="labelMonthly">Facturación
+          Mensual</span>
+        <div class="pricing-toggle-btn" id="billingToggle" role="button" tabindex="0"
+          aria-label="Cambiar entre mensual y anual">
+          <div class="pricing-toggle-pill active" id="pillMonthly">Mensual</div>
+          <div class="pricing-toggle-pill" id="pillAnnual">Anual</div>
+        </div>
+        <span class="discount-save-badge">🔥 Ahorra 38% + 2 meses gratis</span>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Plan 1: Individual -->
+        <div class="pricing-card">
+          <div>
+            <div class="pricing-plan-name">Curso Individual</div>
+            <div class="pricing-plan-desc">Ideal si deseas dominar una habilidad específica a tu ritmo.</div>
+            <div class="pricing-cost">
+              <span class="pricing-amount">$27</span>
+              <span class="pricing-period">/ curso promedio</span>
+            </div>
+            <ul class="pricing-features-list">
+              <li><span class="check-icon">✓</span> Acceso de por vida al curso elegido</li>
+              <li><span class="check-icon">✓</span> Certificado digital verificado</li>
+              <li><span class="check-icon">✓</span> Proyectos prácticos y plantillas descargables</li>
+              <li><span class="check-icon">✓</span> Soporte por correo en 48h</li>
+              <li class="dimmed"><span>✕</span> Mentorías en vivo</li>
+              <li class="dimmed"><span>✕</span> Acceso a catálogo completo</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" onclick="scrollToCatalog()" style="width:100%;">
+            Elegir un curso
+          </button>
+        </div>
+
+        <!-- Plan 2: Plus (Featured) -->
+        <div class="pricing-card featured">
+          <span class="pricing-featured-tag">Más Recomendado</span>
+          <div>
+            <div class="pricing-plan-name">LearnyHub Plus</div>
+            <div class="pricing-plan-desc">Acceso total a todos los cursos con mentoría y sesiones grupales.</div>
+            <div class="pricing-cost">
+              <span class="pricing-amount" id="plusPrice">$19.99</span>
+              <span class="pricing-period" id="plusPeriod">/ mes</span>
+            </div>
+            <ul class="pricing-features-list">
+              <li><span class="check-icon">✓</span> <strong>Acceso ilimitado a los 38 cursos</strong></li>
+              <li><span class="check-icon">✓</span> Todos los certificados incluidos sin costo extra</li>
+              <li><span class="check-icon">✓</span> Descarga de recursos y código fuente</li>
+              <li><span class="check-icon">✓</span> 2 sesiones de mentoría grupal al mes en vivo</li>
+              <li><span class="check-icon">✓</span> Comunidad privada de estudiantes</li>
+              <li><span class="check-icon">✓</span> Soporte prioritario por chat (12h)</li>
+            </ul>
+          </div>
+          <button class="btn btn-gold btn-glow" id="subscribePlusBtn" style="width:100%;">
+            Comenzar mi suscripción 🚀
+          </button>
+        </div>
+
+        <!-- Plan 3: Anual Pro -->
+        <div class="pricing-card">
+          <div>
+            <div class="pricing-plan-name">Membresía Anual</div>
+            <div class="pricing-plan-desc">La máxima aceleración profesional con mentoría individual y certificación
+              express.</div>
+            <div class="pricing-cost">
+              <span class="pricing-amount" id="annualPrice">$149</span>
+              <span class="pricing-period" id="annualPeriod">/ año ($12.42/mes)</span>
+            </div>
+            <ul class="pricing-features-list">
+              <li><span class="check-icon">✓</span> Todo lo incluido en LearnyHub Plus</li>
+              <li><span class="check-icon">✓</span> <strong>1 mentoría 1 a 1 trimestral con instructor</strong></li>
+              <li><span class="check-icon">✓</span> Revisión personalizada de tu CV y portafolio</li>
+              <li><span class="check-icon">✓</span> Acceso anticipado a cursos nuevos</li>
+              <li><span class="check-icon">✓</span> Soporte VIP por WhatsApp 24/7</li>
+            </ul>
+          </div>
+          <button class="btn btn-outline" id="subscribeAnnualBtn" style="width:100%;">
+            Elegir membresía anual
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTERACTIVE CERTIFICATE VERIFIER ================= -->
+  <section class="section cert-section" id="certificados">
+    <div class="wrap">
+      <div class="cert-verifier-grid">
+        <div>
+          <span class="path-badge">Verificación Oficial</span>
+          <h2 style="margin-top:8px;">Validador de Certificados Oficiales</h2>
+          <p style="color:var(--text-muted); margin-top:8px;">
+            Cada estudiante que concluye exitosamente un curso en LearnyHub recibe una credencial digital infalsificable
+            con código de validación único para empresas reclutadoras.
+          </p>
+
+          <div class="cert-input-group">
+            <input type="text" id="certCodeInput" placeholder="Ej. LH-2026-PYTHON" value="LH-2026-MARKETING"
+              aria-label="Código de certificado">
+            <button class="btn btn-primary" id="verifyCertBtn">Verificar</button>
+          </div>
+
+          <div style="display:flex; gap:10px; align-items:center;">
+            <span style="font-size:0.8rem; color:var(--text-soft);">Códigos de prueba:</span>
+            <button class="btn btn-sm btn-outline" onclick="loadCertSample('LH-2026-MARKETING')">Marketing</button>
+            <button class="btn btn-sm btn-outline" onclick="loadCertSample('LH-7741-PYTHON')">Python</button>
+            <button class="btn btn-sm btn-outline" onclick="loadCertSample('LH-9932-EXCEL')">Excel</button>
+          </div>
+        </div>
+
+        <!-- Live Holographic Certificate Preview -->
+        <div class="cert-preview-card" id="certPreviewCard">
+          <div class="cert-badge-hologram">★</div>
+          <div
+            style="font-family:var(--font-mono); font-size:0.75rem; color:var(--primary); font-weight:700; letter-spacing:0.1em; text-transform:uppercase;">
+            CERTIFICADO DE ACREDITACIÓN PROFESIONAL
+          </div>
+          <h3 style="font-size:1.6rem; margin:14px 0 4px;" id="certStudentName">Camila Restrepo Martínez</h3>
+          <p style="font-size:0.9rem; color:var(--text-soft); margin-bottom:16px;">
+            Ha completado satisfactoriamente los requisitos teóricos y prácticos del curso:
+          </p>
+          <div style="font-size:1.15rem; font-weight:700; color:var(--primary);" id="certCourseTitle">
+            Marketing Digital & Publicidad en Meta Ads
+          </div>
+          <div
+            style="display:flex; justify-content:space-between; align-items:flex-end; margin-top:24px; padding-top:16px; border-top:1px solid var(--border);">
+            <div>
+              <div style="font-size:0.75rem; color:var(--text-soft);">ID DE VERIFICACIÓN</div>
+              <div style="font-family:var(--font-mono); font-size:0.88rem; font-weight:700;" id="certDisplayId">
+                LH-2026-MARKETING</div>
+              <div style="font-size:0.75rem; color:var(--success); font-weight:600; margin-top:4px;">● ESTADO:
+                ACREDITADO Y VERIFICADO</div>
+            </div>
+            <button class="btn btn-sm btn-outline"
+              onclick="showToast('🏆 Enlace del certificado copiado al portapapeles')">
+              Compartir 🔗
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section class="section" id="nosotros">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>Lo que dicen nuestros graduados</h2>
+          <p>Profesionales que aplicaron lo aprendido para conseguir empleo, aumentos o independizarse.</p>
+        </div>
+        <div class="section-num">Historias Reales</div>
+      </div>
+
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Terminé el curso de Excel y a las dos semanas ya estaba aplicando fórmulas avanzadas
+              y dashboards para mi gerencia. Me promovieron a coordinadora."</p>
+          </div>
+          <div class="testi-author">
+            <img class="testi-avatar"
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=80&h=80&fit=crop&crop=faces"
+              alt="Marcela R.">
+            <div class="testi-info">
+              <b>Marcela Rodríguez</b>
+              <span>Analista Administrativa · Colombia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"El plan anual de LearnyHub me costó menos que una sola certificación en otras
+              plataformas y la calidad del curso de Python con IA es insuperable."</p>
+          </div>
+          <div class="testi-author">
+            <img class="testi-avatar"
+              src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=faces"
+              alt="Diego F.">
+            <div class="testi-info">
+              <b>Diego Fernández</b>
+              <span>Desarrollador Jr. & Freelancer · México</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card">
+          <div>
+            <div class="testi-stars">★★★★★</div>
+            <p class="testi-quote">"Aprendí a estructurar campañas de Meta Ads desde cero para mi tienda en línea. En el
+              primer mes duplicamos el retorno de inversión publicitaria."</p>
+          </div>
+          <div class="testi-author">
+            <img class="testi-avatar"
+              src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&h=80&fit=crop&crop=faces"
+              alt="Sofía V.">
+            <div class="testi-info">
+              <b>Sofía Valenzuela</b>
+              <span>Emprendedora E-commerce · Panamá</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= INTERACTIVE FAQ ACCORDION ================= -->
+  <section class="section" style="background:var(--surface-alt); border-top:1px solid var(--border);">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center; flex-direction:column; align-items:center;">
+        <div>
+          <h2>Preguntas Frecuentes</h2>
+          <p style="margin:8px auto 0;">Todo lo que necesitas saber antes de dar el paso.</p>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Cuánto tiempo tengo para completar un curso individual?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Los cursos individuales comprados en LearnyHub tienen acceso ilimitado y de por vida, incluyendo todas
+              las actualizaciones que reciba el temario en el futuro.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Los certificados tienen validez laboral?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Sí, cada certificado emitido incluye un identificador único verificable online mediante nuestro validador
+              público, ideal para respaldar tus habilidades en LinkedIn y entrevistas laborales.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Qué métodos de pago aceptan?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Aceptamos tarjetas de crédito y débito internacionales (Visa, Mastercard, Amex), PayPal y transferencia
+              bancaria local sin comisiones ocultas.</p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>¿Puedo cancelar mi plan mensual cuando quiera?</span>
+            <span class="faq-icon">▼</span>
+          </button>
+          <div class="faq-answer">
+            <p>Por supuesto. Puedes cancelar tu suscripción con un solo clic desde tu panel de usuario sin
+              penalizaciones ni cláusulas de permanencia.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="index.html" class="brand-logo-container" style="padding:0; margin-bottom:12px;">
+          <div class="brand-logo-mark" style="width:36px; height:36px;">
+            <svg class="logo-svg" viewBox="0 0 100 100" fill="none">
+              <polygon points="50,18 82,34 50,48 18,34" fill="#6366F1" />
+              <path d="M26,42 L38,48 L38,72 L50,78 L50,86 L26,74 Z" fill="#3B82F6" />
+              <path d="M74,42 L62,48 L62,72 L50,78 L50,86 L74,74 Z" fill="#1E40AF" />
+              <circle cx="50" cy="30" r="4" fill="#F59E0B" />
+            </svg>
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-title" style="color:#FFFFFF; font-size:1.3rem;">Learny<span
+                class="gradient-hub">Hub</span></span>
+          </div>
+        </a>
+        <p style="color:#94A3B8; font-size:0.88rem; max-width:32ch; margin-top:8px;">
+          Educación en línea práctica y accesible para que desarrolles habilidades profesionales reales sin pausar tu
+          vida.
+        </p>
+      </div>
+
+      <div>
+        <h4>Cursos</h4>
+        <ul>
+          <li><a href="#catalogo" onclick="filterBy('tecnologia')">Tecnología & Código</a></li>
+          <li><a href="#catalogo" onclick="filterBy('negocios')">Negocios & Marketing</a></li>
+          <li><a href="#catalogo" onclick="filterBy('creatividad')">Diseño & Creatividad</a></li>
+          <li><a href="#catalogo" onclick="filterBy('idiomas')">Idiomas para el Trabajo</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#nosotros">Sobre Nosotros</a></li>
+          <li><a href="#precios">Planes y Tarifas</a></li>
+          <li><a href="trabaja-con-nosotros.html">Trabaja con nosotros</a></li>
+          <li><a href="contacto.html">Contacto y Soporte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="terminos.html">Términos de uso</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="reembolsos.html">Política de reembolsos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span>© 2026 LearnyHub Global Inc. Todos los derechos reservados.</span>
+      <span>Panamá · <a href="mailto:contacto@learnyhub.com" style="color:#CBD5E1;">contacto@learnyhub.com</a></span>
+    </div>
+  </footer>
+
+  <!-- ================= INTERACTIVE COURSE PREVIEW / SYLLABUS MODAL ================= -->
+  <div class="overlay" id="previewModalOverlay" aria-modal="true" role="dialog">
+    <div class="modal" style="max-width:680px;">
+      <button class="modal-close" id="closePreviewBtn" aria-label="Cerrar vista previa">&times;</button>
+      <div id="previewModalContent">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= SHOPPING CART & LIVE CHECKOUT MODAL ================= -->
+  <div class="overlay" id="cartOverlay" aria-modal="true" role="dialog">
+    <div class="modal">
+      <button class="modal-close" id="closeCartBtn" aria-label="Cerrar">&times;</button>
+
+      <!-- Cart View -->
+      <div id="cartView">
+        <h3 style="font-size:1.4rem;">Tu Carrito de Compra</h3>
+        <div class="cart-list" id="cartList"></div>
+
+        <!-- Promo Code Input -->
+        <div class="cart-promo-box" id="cartPromoBox">
+          <input type="text" id="promoCodeInput" placeholder="Código de descuento (ej. LEARNY20)">
+          <button class="btn btn-sm btn-primary" id="applyPromoBtn">Aplicar</button>
+        </div>
+        <div id="promoMessage" style="font-size:0.82rem; margin-top:-10px; margin-bottom:12px; display:none;"></div>
+
+        <div class="cart-total-row" id="cartTotalRow" style="display:none;">
+          <span>Total a pagar</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+
+        <button class="btn btn-gold btn-glow" id="goToPayBtn" style="width:100%; margin-top:20px; display:none;">
+          Continuar al pago seguro 🔒
+        </button>
+      </div>
+
+      <!-- Checkout Payment Form -->
+      <div class="pay-form" id="payForm">
+        <h3>Pago Seguro</h3>
+        <p style="font-size:0.88rem; color:var(--text-soft); margin-top:4px;">Cifrado bancario de extremo a extremo.</p>
+
+        <!-- Payment Method Tabs -->
+        <div class="pay-methods">
+          <div class="pm-chip active" data-pm="card">💳 Tarjeta</div>
+          <div class="pm-chip" data-pm="paypal">🅿️ PayPal</div>
+          <div class="pm-chip" data-pm="transfer">🏦 Transferencia</div>
+        </div>
+
+        <!-- Credit Card Live Interactive Visualizer -->
+        <div id="pmCard">
+          <div class="visual-credit-card">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <div class="card-chip"></div>
+              <span style="font-size:0.95rem; font-weight:700; letter-spacing:1px;">LearnyPay</span>
+            </div>
+            <div class="card-number-display" id="cardVisualNumber">•••• •••• •••• ••••</div>
+            <div class="card-meta-display">
+              <div>
+                <span>TITULAR</span>
+                <b id="cardVisualName">TU NOMBRE</b>
+              </div>
+              <div>
+                <span>EXPIRA</span>
+                <b id="cardVisualExp">MM/AA</b>
+              </div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="cardName">Nombre completo del titular</label>
+            <input type="text" id="cardName" placeholder="Como figura en la tarjeta" required>
+          </div>
+          <div class="field">
+            <label for="cardNumber">Número de tarjeta</label>
+            <input type="text" id="cardNumber" placeholder="4000 1234 5678 9010" maxlength="19" required>
+          </div>
+          <div class="row3">
+            <div class="field">
+              <label for="cardExp">Vencimiento</label>
+              <input type="text" id="cardExp" placeholder="MM/AA" maxlength="5" required>
+            </div>
+            <div class="field">
+              <label for="cardCvc">CVC</label>
+              <input type="text" id="cardCvc" placeholder="123" maxlength="4" required>
+            </div>
+            <div class="field">
+              <label for="cardZip">C. Postal</label>
+              <input type="text" id="cardZip" placeholder="08001">
+            </div>
+          </div>
+        </div>
+
+        <!-- PayPal Option -->
+        <div id="pmPaypal" style="display:none; text-align:center; padding:24px 0;">
+          <p style="font-size:0.95rem; color:var(--text-muted); margin-bottom:16px;">
+            Serás redirigido a PayPal para confirmar tu compra de forma instantánea y segura.
+          </p>
+          <div class="field">
+            <label for="paypalEmail">Correo de tu cuenta PayPal</label>
+            <input type="email" id="paypalEmail" placeholder="tucorreo@ejemplo.com">
+          </div>
+        </div>
+
+        <!-- Transfer Option -->
+        <div id="pmTransfer" style="display:none;">
+          <div
+            style="background:var(--surface-alt); padding:16px; border-radius:var(--radius-sm); border:1px solid var(--border); font-size:0.86rem; color:var(--text-muted); margin-bottom:16px;">
+            <b>Banco General Panamá</b><br>
+            Cuenta Corriente: <code>03-01-01-123456-7</code><br>
+            Beneficiario: LearnyHub Global S.A.<br>
+            <button class="btn btn-sm btn-outline" style="margin-top:8px;"
+              onclick="navigator.clipboard.writeText('03-01-01-123456-7'); showToast('📋 Número de cuenta copiado');">
+              Copiar número de cuenta
+            </button>
+          </div>
+          <div class="field">
+            <label for="transferRef">Número de comprobante / Referencia bancaria</label>
+            <input type="text" id="transferRef" placeholder="Ej. TRANS-984210">
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="buyerEmail">Correo electrónico para enviar acceso y certificado</label>
+          <input type="email" id="buyerEmail" placeholder="ejemplo@correo.com" required>
+        </div>
+
+        <div class="cart-total-row" style="margin-top:14px;">
+          <span>Total a pagar</span>
+          <span id="payTotal">$0.00</span>
+        </div>
+
+        <button class="btn btn-gold btn-glow" id="confirmPayBtn" style="width:100%; margin-top:20px;">
+          Completar Pago Seguro 🔒
+        </button>
+        <p style="text-align:center; margin-top:12px;">
+          <a href="#" id="backToCartBtn" style="font-size:0.85rem; color:var(--text-soft);">← Volver a revisar
+            carrito</a>
+        </p>
+      </div>
+
+      <!-- Success Screen -->
+      <div class="success-view" id="successView">
+        <div class="success-check">✓</div>
+        <h3 style="font-size:1.6rem;">¡Pago Completado con Éxito!</h3>
+        <p style="color:var(--text-muted); margin-top:10px; max-width:44ch; margin-left:auto; margin-right:auto;">
+          Tu acceso a la plataforma está activo. Hemos enviado las instrucciones, recibo fiscal y credenciales a tu
+          correo.
+        </p>
+        <div
+          style="background:var(--surface-alt); border:1px dashed var(--border); padding:14px; border-radius:var(--radius-sm); margin:20px auto 0; max-width:340px; font-family:var(--font-mono); font-size:0.84rem;">
+          Orden: #LH-ORD-2026-9481<br>
+          Estado: Aprobado Inmediato
+        </div>
+        <button class="btn btn-primary" style="margin-top:24px;" id="closeSuccessBtn">
+          Entrar a mi aula virtual 🎓
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notifications Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Floating Back to Top Button -->
+  <button class="back-to-top" id="backToTopBtn" aria-label="Volver arriba">↑</button>
+
+  <!-- ================= JAVASCRIPT ================= -->
+  <script>
+    /* ==========================================================================
+       Data: Courses & Tracks
+       ========================================================================== */
+    const COURSES = [
+      {
+        id: 1,
+        cat: "tecnologia",
+        badge: "Bestseller",
+        icon: "</>",
+        name: "Programación desde Cero con Python & IA",
+        desc: "Lógica computacional, estructuras de datos, automatización con scripts y tu primer proyecto con librerías modernas.",
+        price: 34.99,
+        oldPrice: 49.99,
+        hours: "32h",
+        level: "Principiante",
+        rating: "4.9",
+        reviews: "1,840",
+        instructor: { name: "Carlos Mendoza", role: "Sr. Software Engineer", avatar: "CM" },
+        modules: [
+          { title: "Módulo 1: Fundamentos y Sintaxis Moderna", hours: "6h" },
+          { title: "Módulo 2: Estructuras, Bucles y Funciones", hours: "8h" },
+          { title: "Módulo 3: Automatización de Tareas y APIs", hours: "10h" },
+          { title: "Módulo 4: Proyecto Final: Bot de IA en Producción", hours: "8h" }
+        ]
+      },
+      {
+        id: 2,
+        cat: "tecnologia",
+        badge: "Alta Demanda",
+        icon: "⌗",
+        name: "Excel Avanzado y Business Intelligence",
+        desc: "Domina fórmulas complejas, Power Query, tablas dinámicas avanzadas y crea dashboards ejecutivos de alto impacto.",
+        price: 22.99,
+        oldPrice: 29.99,
+        hours: "18h",
+        level: "Principiante a Intermedio",
+        rating: "4.95",
+        reviews: "2,410",
+        instructor: { name: "Valeria Guzmán", role: "Data Analyst Lead", avatar: "VG" },
+        modules: [
+          { title: "Módulo 1: Fórmulas Lógicas y Búsquedas Avanzadas", hours: "4h" },
+          { title: "Módulo 2: Power Query y Modelado de Datos", hours: "5h" },
+          { title: "Módulo 3: Tablas Dinámicas y KPIs Financieros", hours: "4h" },
+          { title: "Módulo 4: Dashboard Interactivo para Dirección", hours: "5h" }
+        ]
+      },
+      {
+        id: 3,
+        cat: "negocios",
+        badge: "Más Vendido",
+        icon: "↗",
+        name: "Marketing Digital & Performance Ads",
+        desc: "Estrategias de adquisición de clientes con campañas rentables en Meta (Facebook, Instagram) y Google Ads.",
+        price: 29.99,
+        oldPrice: 39.99,
+        hours: "24h",
+        level: "Intermedio",
+        rating: "4.88",
+        reviews: "1,520",
+        instructor: { name: "Andrés Silva", role: "Growth Marketer", avatar: "AS" },
+        modules: [
+          { title: "Módulo 1: Embudos de Conversión y Audiencias", hours: "5h" },
+          { title: "Módulo 2: Creación de Anuncios en Meta Ads Manager", hours: "7h" },
+          { title: "Módulo 3: Métricas de Retorno (ROAS) y Optimización", hours: "6h" },
+          { title: "Módulo 4: Automatización con Email Marketing", hours: "6h" }
+        ]
+      },
+      {
+        id: 4,
+        cat: "negocios",
+        badge: "Esencial",
+        icon: "$",
+        name: "Finanzas Personales e Introducción a la Inversión",
+        desc: "Aprende a presupuestar, eliminar deudas tóxicas, crear tu fondo de emergencia e invertir en fondos indexados.",
+        price: 24.99,
+        oldPrice: 34.99,
+        hours: "14h",
+        level: "Todos los niveles",
+        rating: "4.8",
+        reviews: "890",
+        instructor: { name: "Mariana Ortiz", role: "Asesora Financiera", avatar: "MO" },
+        modules: [
+          { title: "Módulo 1: Radiografía Financiera y Presupuesto", hours: "3h" },
+          { title: "Módulo 2: Estrategias para Salir de Deuda", hours: "3h" },
+          { title: "Módulo 3: Ahorro Estratégico y Fondos Seguros", hours: "4h" },
+          { title: "Módulo 4: Introducción a Inversión en Bolsa & ETFs", hours: "4h" }
+        ]
+      },
+      {
+        id: 5,
+        cat: "creatividad",
+        badge: "Popular",
+        icon: "◆",
+        name: "Diseño Gráfico Profesional con Canva & Photoshop",
+        desc: "Crea identidades visuales, publicaciones atractivas para redes sociales y piezas publicitarias profesionales.",
+        price: 27.99,
+        oldPrice: 36.99,
+        hours: "20h",
+        level: "Principiante",
+        rating: "4.85",
+        reviews: "1,120",
+        instructor: { name: "Lucía Paredes", role: "Directora de Arte", avatar: "LP" },
+        modules: [
+          { title: "Módulo 1: Teoría del Color, Tipografía y Composición", hours: "4h" },
+          { title: "Módulo 2: Dominio Práctico de Canva Pro", hours: "5h" },
+          { title: "Módulo 3: Retoque y Montajes en Photoshop", hours: "6h" },
+          { title: "Módulo 4: Creación de Portafolio para Clientes", hours: "5h" }
+        ]
+      },
+      {
+        id: 6,
+        cat: "creatividad",
+        badge: "Creativo",
+        icon: "◎",
+        name: "Fotografía Digital & Edición para Celulares",
+        desc: "Composición visual, iluminación natural y retoque profesional con Lightroom Mobile para creadores de contenido.",
+        price: 26.99,
+        oldPrice: 34.99,
+        hours: "16h",
+        level: "Principiante",
+        rating: "4.75",
+        reviews: "730",
+        instructor: { name: "Santiago Mora", role: "Fotógrafo Comercial", avatar: "SM" },
+        modules: [
+          { title: "Módulo 1: Reglas de Composición y Encuadre", hours: "4h" },
+          { title: "Módulo 2: Manejo de Luz Natural y Artificial", hours: "4h" },
+          { title: "Módulo 3: Edición con Lightroom Mobile", hours: "5h" },
+          { title: "Módulo 4: Estilo Visual para Instagram y Portafolio", hours: "3h" }
+        ]
+      },
+      {
+        id: 7,
+        cat: "idiomas",
+        badge: "Top Salarios",
+        icon: "A",
+        name: "Inglés para Negocios y Entrevistas de Trabajo",
+        desc: "Vocabulario corporativo, redacción de emails ejecutivos, simulaciones de entrevistas de trabajo y presentaciones.",
+        price: 32.99,
+        oldPrice: 44.99,
+        hours: "30h",
+        level: "Intermedio (B1 a B2)",
+        rating: "4.92",
+        reviews: "1,980",
+        instructor: { name: "David Miller", role: "Corporate English Coach", avatar: "DM" },
+        modules: [
+          { title: "Módulo 1: Business Vocabulary & Networking", hours: "7h" },
+          { title: "Módulo 2: Redacción Profesional de Emails y Reportes", hours: "7h" },
+          { title: "Módulo 3: Preparación para Entrevistas en Inglés", hours: "8h" },
+          { title: "Módulo 4: Presentaciones y Negociación", hours: "8h" }
+        ]
+      },
+      {
+        id: 8,
+        cat: "negocios",
+        badge: "Bienestar",
+        icon: "↺",
+        name: "Productividad, Hábitos y Gestión del Tiempo",
+        desc: "Sistemas probados de enfoque profundo, métodos como Pomodoro y Time-blocking para lograr más en menos horas.",
+        price: 19.99,
+        oldPrice: 26.99,
+        hours: "10h",
+        level: "Todos los niveles",
+        rating: "4.8",
+        reviews: "640",
+        instructor: { name: "Elena Duarte", role: "Executive Coach", avatar: "ED" },
+        modules: [
+          { title: "Módulo 1: Eliminación de Distracciones y Procrastinación", hours: "2.5h" },
+          { title: "Módulo 2: Construcción de Hábitos Atómicos", hours: "2.5h" },
+          { title: "Módulo 3: Sistemas de Gestión de Tareas (Notion / Trello)", hours: "3h" },
+          { title: "Módulo 4: Planificación Semanal Sostenible", hours: "2h" }
+        ]
+      }
+    ];
+
+    const TRACK_DATA = {
+      marketing: {
+        title: "Marketing Digital & Performance Ads",
+        courseId: 3,
+        weeks: [
+          { week: "Sem. 1", title: "Fundamentos y Psicología del Consumidor", tag: "En vivo + Plantillas" },
+          { week: "Sem. 2", title: "Configuración de Campañas en Meta Ads", tag: "Proyecto Práctico" },
+          { week: "Sem. 3", title: "Google Ads, Copywriting y Embudos", tag: "Estudio de Caso" },
+          { week: "Sem. 4", title: "Auditoría de Cuenta & Certificación", tag: "Certificado Acreditado" }
+        ]
+      },
+      python: {
+        title: "Desarrollo con Python & Inteligencia Artificial",
+        courseId: 1,
+        weeks: [
+          { week: "Sem. 1", title: "Sintaxis, Tipos de Datos y Lógica", tag: "Ejercicios Interactivos" },
+          { week: "Sem. 2", title: "Estructuras de Control y Modularización", tag: "Proyecto Guiado" },
+          { week: "Sem. 3", title: "Consumo de APIs y Manipulación con Pandas", tag: "Scripts Reales" },
+          { week: "Sem. 4", title: "Deploy de Bot Asistente con OpenAI", tag: "Portafolio GitHub" }
+        ]
+      },
+      excel: {
+        title: "Excel Avanzado y Análisis de Datos Empresarial",
+        courseId: 2,
+        weeks: [
+          { week: "Sem. 1", title: "Fórmulas Matriciales y Búsquedas Complejas", tag: "Archivos .xlsx" },
+          { week: "Sem. 2", title: "Automatización con Power Query", tag: "Caso Financiero" },
+          { week: "Sem. 3", title: "Tablas Dinámicas y Modelos de Negocio", tag: "Plantillas KPI" },
+          { week: "Sem. 4", title: "Dashboard Ejecutivo Interactivo", tag: "Certificado LearnyHub" }
+        ]
+      },
+      design: {
+        title: "Diseño Gráfico Publicitario & Redes Sociales",
+        courseId: 5,
+        weeks: [
+          { week: "Sem. 1", title: "Bases de Diseño, Jerarquía y Paletas", tag: "Guía de Estilo" },
+          { week: "Sem. 2", title: "Diseño Eficaz para Feed, Stories y Reels", tag: "Templates Canva" },
+          { week: "Sem. 3", title: "Composición de Anuncios que Convierten", tag: "Casos de Éxito" },
+          { week: "Sem. 4", title: "Entrega de Brand Kit y Portafolio", tag: "Revisión 1 a 1" }
+        ]
+      }
+    };
+
+    /* ==========================================================================
+       State Management
+       ========================================================================== */
+    let cart = [];
+    let activeCat = "todos";
+    let searchQuery = "";
+    let activeSort = "popular";
+    let activePM = "card";
+    let discountApplied = 0; // 0.20 when promo LEARNY20 is active
+    let promoCodeName = "";
+    let favorites = new Set();
+    let currentTrack = "marketing";
+
+    /* ==========================================================================
+       Theme Toggle (Dark / Light)
+       ========================================================================== */
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+
+    function initTheme() {
+      const savedTheme = localStorage.getItem('learny_theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+    }
+
+    themeToggleBtn.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
+      const newTheme = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('learny_theme', newTheme);
+      themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+      showToast(newTheme === 'dark' ? '🌙 Modo oscuro activado' : '☀️ Modo claro activado');
+    });
+
+    initTheme();
+
+    /* ==========================================================================
+       Interactive Logo 3D Tilt Effect
+       ========================================================================== */
+    const logoContainer = document.getElementById('brandLogo');
+    const logoMark = document.getElementById('logoIconMark');
+
+    if (logoContainer && logoMark) {
+      logoContainer.addEventListener('mousemove', (e) => {
+        const rect = logoContainer.getBoundingClientRect();
+        const x = e.clientX - rect.left - rect.width / 2;
+        const y = e.clientY - rect.top - rect.height / 2;
+        logoMark.style.transform = `scale(1.15) rotateX(${-y * 0.4}deg) rotateY(${x * 0.4}deg)`;
+      });
+
+      logoContainer.addEventListener('mouseleave', () => {
+        logoMark.style.transform = `scale(1) rotateX(0deg) rotateY(0deg)`;
+      });
+
+      logoContainer.addEventListener('click', (e) => {
+        logoMark.style.transform = `scale(0.85) rotateZ(10deg)`;
+        setTimeout(() => {
+          logoMark.style.transform = `scale(1.1) rotateZ(0deg)`;
+        }, 150);
+      });
+    }
+
+    /* ==========================================================================
+       Render Courses with Real-Time Filtering & Sorting
+       ========================================================================== */
+    function labelFor(cat) {
+      const map = { tecnologia: "Tecnología", negocios: "Negocios", creatividad: "Creatividad", idiomas: "Idiomas" };
+      return map[cat] || cat;
+    }
+
+    function inCart(id) {
+      return cart.some(item => item.id === 'course-' + id);
+    }
+
+    function renderCourses() {
+      const grid = document.getElementById('courseGrid');
+      let filtered = COURSES.filter(c => {
+        const matchesCat = activeCat === "todos" || c.cat === activeCat;
+        const matchesSearch = !searchQuery ||
+          c.name.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          c.desc.toLowerCase().includes(searchQuery.toLowerCase()) ||
+          labelFor(c.cat).toLowerCase().includes(searchQuery.toLowerCase());
+        return matchesCat && matchesSearch;
+      });
+
+      // Sorting
+      if (activeSort === 'price-asc') {
+        filtered.sort((a, b) => a.price - b.price);
+      } else if (activeSort === 'price-desc') {
+        filtered.sort((a, b) => b.price - a.price);
+      } else if (activeSort === 'duration') {
+        filtered.sort((a, b) => parseInt(b.hours) - parseInt(a.hours));
+      }
+
+      document.getElementById('catalogCountBadge').textContent = `${filtered.length} cursos encontrados`;
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div style="grid-column: 1 / -1; text-align: center; padding: 48px 20px; background: var(--surface); border-radius: var(--radius-md); border: 1px dashed var(--border);">
+            <div style="font-size: 2.2rem; margin-bottom: 12px;">🔍</div>
+            <h3 style="font-size: 1.25rem;">No encontramos cursos con "${searchQuery}"</h3>
+            <p style="color: var(--text-soft); margin-top: 6px;">Prueba buscando otra palabra clave o restablece los filtros.</p>
+            <button class="btn btn-sm btn-outline" style="margin-top: 16px;" onclick="clearSearchFilter()">Ver todos los cursos</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(c => `
+        <div class="course-card" id="card-${c.id}">
+          <div>
+            <div class="course-card-top">
+              <div class="course-card-icon">${c.icon}</div>
+              <div class="course-badges-wrap">
+                <span class="course-featured-badge">${c.badge}</span>
+                <button class="fav-btn ${favorites.has(c.id) ? 'active' : ''}" onclick="toggleFavorite(${c.id})" aria-label="Favorito">
+                  ${favorites.has(c.id) ? '❤️' : '🤍'}
+                </button>
+              </div>
+            </div>
+            <div class="course-card-category">${labelFor(c.cat)}</div>
+            <h3>${c.name}</h3>
+            <p>${c.desc}</p>
+            
+            <div class="course-instructor-meta">
+              <div class="instructor-avatar">${c.instructor.avatar}</div>
+              <div class="instructor-name">Por <b>${c.instructor.name}</b> · ${c.instructor.role}</div>
+            </div>
+
+            <div class="course-stats-meta">
+              <span class="course-rating">★ ${c.rating}</span>
+              <span>(${c.reviews} reseñas)</span>
+              <span>⏱ ${c.hours}</span>
+              <span>🎓 ${c.level}</span>
+            </div>
+          </div>
+
+          <div class="course-card-bottom">
+            <div class="price-box">
+              <span class="price-original">$${c.oldPrice.toFixed(2)}</span>
+              <span class="price-current">$${c.price.toFixed(2)}</span>
+            </div>
+            <div class="course-actions">
+              <button class="btn-preview" onclick="openCoursePreview(${c.id})" title="Ver temario">
+                Temario
+              </button>
+              <button class="btn-add-cart ${inCart(c.id) ? 'added' : ''}" id="add-${c.id}" onclick="addCourseToCart(${c.id})">
+                ${inCart(c.id) ? '✓ Listo' : '+ Agregar'}
+              </button>
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleFavorite(id) {
+      if (favorites.has(id)) {
+        favorites.delete(id);
+        showToast('🤍 Curso removido de tus favoritos');
+      } else {
+        favorites.add(id);
+        showToast('❤️ ¡Curso guardado en tus favoritos!');
+      }
+      renderCourses();
+    }
+
+    /* ==========================================================================
+       Interactive Search & Filters
+       ========================================================================== */
+    const searchInput = document.getElementById('courseSearchInput');
+    const searchClearBtn = document.getElementById('searchClearBtn');
+    const sortSelect = document.getElementById('courseSortSelect');
+
+    searchInput.addEventListener('input', (e) => {
+      searchQuery = e.target.value.trim();
+      searchClearBtn.classList.toggle('visible', searchQuery.length > 0);
+      renderCourses();
+    });
+
+    searchClearBtn.addEventListener('click', clearSearchFilter);
+
+    function clearSearchFilter() {
+      searchInput.value = '';
+      searchQuery = '';
+      searchClearBtn.classList.remove('visible');
+      activeCat = 'todos';
+      document.querySelectorAll('.filter-chip').forEach(c => c.classList.remove('active'));
+      const allChip = document.querySelector('.filter-chip[data-cat="todos"]');
+      if (allChip) allChip.classList.add('active');
+      renderCourses();
+    }
+
+    sortSelect.addEventListener('change', (e) => {
+      activeSort = e.target.value;
+      renderCourses();
+    });
+
+    document.getElementById('categoryFilters').addEventListener('click', (e) => {
+      const chip = e.target.closest('.filter-chip');
+      if (chip) {
+        document.querySelectorAll('.filter-chip').forEach(b => b.classList.remove('active'));
+        chip.classList.add('active');
+        activeCat = chip.dataset.cat;
+        renderCourses();
+      }
+    });
+
+    function filterBy(cat) {
+      activeCat = cat;
+      document.querySelectorAll('.filter-chip').forEach(b => {
+        b.classList.toggle('active', b.dataset.cat === cat);
+      });
+      renderCourses();
+      document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* ==========================================================================
+       Interactive Learning Path / Roadmap Simulator
+       ========================================================================== */
+    function renderTrack(trackKey) {
+      currentTrack = trackKey;
+      const track = TRACK_DATA[trackKey];
+      if (!track) return;
+      document.getElementById('roadmapTitle').textContent = track.title;
+      const container = document.getElementById('trackRowsContainer');
+      container.innerHTML = track.weeks.map((w, idx) => `
+        <div class="path-row-interactive ${idx === 0 ? 'active-week' : ''}" onclick="toggleWeekDetail(this, '${w.week}', '${w.title}')">
+          <span class="path-week-badge">${w.week}</span>
+          <div class="path-row-content">
+            <p>${w.title}</p>
+            <div class="path-tag-wrap">
+              <span class="path-tag-interactive">${w.tag}</span>
+            </div>
+          </div>
+          <span class="path-check-icon">✓</span>
+        </div>
+      `).join('');
+    }
+
+    function toggleWeekDetail(element, week, title) {
+      document.querySelectorAll('.path-row-interactive').forEach(el => el.classList.remove('active-week'));
+      element.classList.add('active-week');
+      showToast(`📌 ${week}: ${title}`);
+    }
+
+    document.getElementById('trackTabs').addEventListener('click', (e) => {
+      const btn = e.target.closest('.track-tab-btn');
+      if (btn) {
+        document.querySelectorAll('.track-tab-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        renderTrack(btn.dataset.track);
+      }
+    });
+
+    document.getElementById('enrollTrackBtn').addEventListener('click', () => {
+      const track = TRACK_DATA[currentTrack];
+      if (track) {
+        addCourseToCart(track.courseId);
+        openCart();
+      }
+    });
+
+    renderTrack('marketing');
+
+    /* ==========================================================================
+       Interactive Course Finder / Quiz
+       ========================================================================== */
+    let quizAnswers = {};
+
+    function selectQuizOption(step, key, label) {
+      quizAnswers[step] = key;
+      const stepElem = document.getElementById(`quizStep${step}`);
+      const cards = stepElem.querySelectorAll('.quiz-option-card');
+      cards.forEach(c => c.classList.remove('selected'));
+      event.currentTarget.classList.add('selected');
+
+      setTimeout(() => {
+        if (step < 3) {
+          stepElem.classList.remove('active');
+          const nextStep = document.getElementById(`quizStep${step + 1}`);
+          nextStep.classList.add('active');
+          document.getElementById('quizStepNumber').textContent = step + 1;
+        } else {
+          calculateQuizResult();
+        }
+      }, 250);
+    }
+
+    function calculateQuizResult() {
+      document.getElementById(`quizStep3`).classList.remove('active');
+      const resultBox = document.getElementById('quizResultBox');
+      resultBox.classList.add('active');
+
+      let recommendedCourse = COURSES[0]; // default Python
+      if (quizAnswers[3] === 'negocios') {
+        recommendedCourse = COURSES.find(c => c.id === 3) || COURSES[2];
+      } else if (quizAnswers[3] === 'creatividad') {
+        recommendedCourse = COURSES.find(c => c.id === 5) || COURSES[4];
+      } else if (quizAnswers[1] === 'salario') {
+        recommendedCourse = COURSES.find(c => c.id === 2) || COURSES[1];
+      }
+
+      document.getElementById('quizRecommendedTitle').textContent = recommendedCourse.name;
+      document.getElementById('quizRecommendedDesc').textContent =
+        `Excelente elección. Con tus respuestas este curso te preparará con habilidades prácticas de alta demanda en ${recommendedCourse.hours} con certificado profesional.`;
+
+      const addBtn = document.getElementById('quizAddToCartBtn');
+      addBtn.onclick = () => {
+        applyDiscount(0.20, "LEARNY20");
+        addCourseToCart(recommendedCourse.id);
+        openCart();
+      };
+    }
+
+    function resetQuiz() {
+      quizAnswers = {};
+      document.getElementById('quizResultBox').classList.remove('active');
+      document.querySelectorAll('.quiz-step').forEach(s => s.classList.remove('active'));
+      document.getElementById('quizStep1').classList.add('active');
+      document.querySelectorAll('.quiz-option-card').forEach(c => c.classList.remove('selected'));
+      document.getElementById('quizStepNumber').textContent = "1";
+    }
+
+    function scrollToQuiz() {
+      document.getElementById('buscador-rutas').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* ==========================================================================
+       Course Preview / Syllabus Modal
+       ========================================================================== */
+    const previewModalOverlay = document.getElementById('previewModalOverlay');
+    const previewModalContent = document.getElementById('previewModalContent');
+    const closePreviewBtn = document.getElementById('closePreviewBtn');
+
+    function openCoursePreview(courseId) {
+      const c = COURSES.find(item => item.id === courseId);
+      if (!c) return;
+
+      previewModalContent.innerHTML = `
+        <div style="display:flex; align-items:center; gap:12px; margin-bottom:14px;">
+          <span class="path-badge">${labelFor(c.cat)}</span>
+          <span style="font-size:0.82rem; color:var(--text-soft); font-family:var(--font-mono);">${c.hours} de contenido práctico</span>
+        </div>
+        <h2 style="font-size:1.55rem; margin-bottom:8px;">${c.name}</h2>
+        <p style="color:var(--text-muted); font-size:0.95rem; margin-bottom:20px;">${c.desc}</p>
+
+        <!-- Simulated Video Preview Player -->
+        <div style="background:#0F172A; border-radius:var(--radius-md); padding:32px 20px; text-align:center; color:#FFFFFF; margin-bottom:22px; position:relative; overflow:hidden;">
+          <div style="position:absolute; inset:0; background:radial-gradient(circle, rgba(79,70,229,0.3) 0%, transparent 70%);"></div>
+          <div style="position:relative; z-index:2;">
+            <div style="width:56px; height:56px; border-radius:50%; background:linear-gradient(135deg, var(--primary), var(--secondary)); display:flex; align-items:center; justify-content:center; margin:0 auto 12px; cursor:pointer; box-shadow:0 4px 15px rgba(6,182,212,0.4);" onclick="showToast('▶️ Reproduciendo muestra de clase en alta definición')">
+              <span style="font-size:1.4rem; margin-left:4px;">▶</span>
+            </div>
+            <div style="font-size:0.95rem; font-weight:700;">Vista Previa de la Clase 1: Introducción y Entorno de Trabajo</div>
+            <div style="font-size:0.75rem; color:#94A3B8; margin-top:4px;">Duración de muestra: 04:15 min · HD 1080p</div>
+          </div>
+        </div>
+
+        <!-- Syllabus Modules Accordion -->
+        <h4 style="font-size:1.1rem; margin-bottom:12px;">Temario detallado del curso</h4>
+        <div style="display:flex; flex-direction:column; gap:8px; margin-bottom:24px;">
+          ${c.modules.map((m, i) => `
+            <div style="padding:12px 16px; background:var(--surface-alt); border-radius:var(--radius-sm); border:1px solid var(--border); display:flex; justify-content:space-between; align-items:center;">
+              <span style="font-size:0.9rem; font-weight:600;">${m.title}</span>
+              <span style="font-size:0.75rem; font-family:var(--font-mono); color:var(--text-soft); background:var(--surface); padding:2px 8px; border-radius:4px; border:1px solid var(--border);">${m.hours}</span>
+            </div>
+          `).join('')}
+        </div>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; padding-top:16px; border-top:1px solid var(--border);">
+          <div>
+            <span style="font-size:0.85rem; color:var(--text-soft); text-decoration:line-through;">$${c.oldPrice.toFixed(2)}</span>
+            <div style="font-size:1.6rem; font-weight:800; color:var(--text-main);">$${c.price.toFixed(2)}</div>
+          </div>
+          <button class="btn btn-primary" onclick="addCourseToCart(${c.id}); closePreview(); openCart();">
+            Comprar este curso ahora
+          </button>
+        </div>
+      `;
+
+      previewModalOverlay.classList.add('open');
+    }
+
+    function closePreview() {
+      previewModalOverlay.classList.remove('open');
+    }
+
+    closePreviewBtn.addEventListener('click', closePreview);
+    previewModalOverlay.addEventListener('click', (e) => {
+      if (e.target === previewModalOverlay) closePreview();
+    });
+
+    /* ==========================================================================
+       Interactive Cart & Checkout Management
+       ========================================================================== */
+    const cartOverlay = document.getElementById('cartOverlay');
+    const openCartBtn = document.getElementById('openCartBtn');
+    const closeCartBtn = document.getElementById('closeCartBtn');
+    const goToPayBtn = document.getElementById('goToPayBtn');
+    const backToCartBtn = document.getElementById('backToCartBtn');
+
+    function openCart() {
+      cartOverlay.classList.add('open');
+      document.getElementById('cartView').style.display = 'block';
+      document.getElementById('payForm').classList.remove('open');
+      document.getElementById('successView').classList.remove('open');
+      renderCart();
+    }
+
+    function closeCart() {
+      cartOverlay.classList.remove('open');
+    }
+
+    openCartBtn.addEventListener('click', openCart);
+    closeCartBtn.addEventListener('click', closeCart);
+    cartOverlay.addEventListener('click', (e) => {
+      if (e.target === cartOverlay) closeCart();
+    });
+
+    goToPayBtn.addEventListener('click', () => {
+      document.getElementById('cartView').style.display = 'none';
+      document.getElementById('payForm').classList.add('open');
+    });
+
+    backToCartBtn.addEventListener('click', (e) => {
+      e.preventDefault();
+      document.getElementById('payForm').classList.remove('open');
+      document.getElementById('cartView').style.display = 'block';
+    });
+
+    function addCourseToCart(id) {
+      const c = COURSES.find(x => x.id === id);
+      if (!c) return;
+      if (inCart(id)) {
+        showToast('ℹ️ Este curso ya está en tu carrito');
+        return;
+      }
+      cart.push({ id: 'course-' + id, name: c.name, price: c.price });
+      renderCourses();
+      renderCart();
+      triggerCartBadgeBounce();
+      showToast(`✅ "${c.name}" agregado al carrito`);
+    }
+
+    function addPlanToCart(name, price) {
+      cart = cart.filter(i => !i.id.startsWith('plan-'));
+      cart.push({ id: 'plan-' + name, name: name, price: price });
+      renderCart();
+      triggerCartBadgeBounce();
+      openCart();
+      showToast(`✨ Plan "${name}" agregado al carrito`);
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(i => i.id !== id);
+      renderCourses();
+      renderCart();
+      triggerCartBadgeBounce();
+      showToast('🗑 Elemento removido del carrito');
+    }
+
+    function triggerCartBadgeBounce() {
+      const count = document.getElementById('cartCount');
+      count.textContent = cart.length;
+      count.classList.remove('bounce');
+      void count.offsetWidth; // trigger reflow
+      count.classList.add('bounce');
+    }
+
+    function renderCart() {
+      const list = document.getElementById('cartList');
+      const totalRow = document.getElementById('cartTotalRow');
+      const goBtn = document.getElementById('goToPayBtn');
+      document.getElementById('cartCount').textContent = cart.length;
+
+      if (cart.length === 0) {
+        list.innerHTML = `
+          <div style="text-align:center; padding:32px 0;">
+            <div style="font-size:2.4rem; margin-bottom:8px;">🛒</div>
+            <p style="color:var(--text-soft); font-size:0.95rem;">Tu carrito está vacío.</p>
+            <button class="btn btn-sm btn-outline" style="margin-top:12px;" onclick="closeCart(); scrollToCatalog();">Ver catálogo de cursos</button>
+          </div>
+        `;
+        totalRow.style.display = 'none';
+        goBtn.style.display = 'none';
+        document.getElementById('cartPromoBox').style.display = 'none';
+        return;
+      }
+
+      document.getElementById('cartPromoBox').style.display = 'flex';
+
+      list.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <div>
+            <div class="cart-item-title">${item.name}</div>
+            <span class="cart-item-remove" onclick="removeFromCart('${item.id}')">Quitar</span>
+          </div>
+          <span style="font-weight:700; font-family:var(--font-mono); font-size:1.05rem;">$${item.price.toFixed(2)}</span>
+        </div>
+      `).join('');
+
+      let subtotal = cart.reduce((s, i) => s + i.price, 0);
+      let total = subtotal;
+
+      if (discountApplied > 0) {
+        const discountAmount = subtotal * discountApplied;
+        total = subtotal - discountAmount;
+      }
+
+      document.getElementById('cartTotal').innerHTML = discountApplied > 0
+        ? `<span style="text-decoration:line-through; font-size:0.9rem; color:var(--text-light); margin-right:8px;">$${subtotal.toFixed(2)}</span> $${total.toFixed(2)} <span style="font-size:0.75rem; color:var(--success); font-weight:700;">(-${discountApplied * 100}%)</span>`
+        : `$${total.toFixed(2)}`;
+
+      document.getElementById('payTotal').textContent = `$${total.toFixed(2)}`;
+      totalRow.style.display = 'flex';
+      goBtn.style.display = 'block';
+    }
+
+    /* Promo code logic */
+    function applyDiscount(percent, codeName) {
+      discountApplied = percent;
+      promoCodeName = codeName;
+      const msg = document.getElementById('promoMessage');
+      if (msg) {
+        msg.style.display = 'block';
+        msg.style.color = 'var(--success)';
+        msg.textContent = `🎉 ¡Cupón ${codeName} aplicado! (20% de descuento)`;
+      }
+      renderCart();
+      showToast(`🎉 ¡Cupón ${codeName} aplicado con éxito!`);
+    }
+
+    document.getElementById('applyPromoBtn').addEventListener('click', () => {
+      const code = document.getElementById('promoCodeInput').value.trim().toUpperCase();
+      if (code === 'LEARNY20' || code === 'PRO2026') {
+        applyDiscount(0.20, code);
+      } else {
+        const msg = document.getElementById('promoMessage');
+        msg.style.display = 'block';
+        msg.style.color = 'var(--danger)';
+        msg.textContent = '❌ Cupón inválido o expirado. Prueba con LEARNY20';
+        showToast('❌ Cupón no válido');
+      }
+    });
+
+    document.getElementById('applyPromoBannerBtn').addEventListener('click', () => {
+      applyDiscount(0.20, 'LEARNY20');
+      document.getElementById('promoCodeInput').value = 'LEARNY20';
+      openCart();
+    });
+
+    /* ==========================================================================
+       Interactive Credit Card Visualizer Inputs
+       ========================================================================== */
+    const cardNameInput = document.getElementById('cardName');
+    const cardNumberInput = document.getElementById('cardNumber');
+    const cardExpInput = document.getElementById('cardExp');
+
+    cardNameInput.addEventListener('input', (e) => {
+      document.getElementById('cardVisualName').textContent = e.target.value.toUpperCase() || 'TU NOMBRE';
+    });
+
+    cardNumberInput.addEventListener('input', (e) => {
+      let v = e.target.value.replace(/\D/g, '').slice(0, 16);
+      e.target.value = v.replace(/(.{4})/g, '$1 ').trim();
+      document.getElementById('cardVisualNumber').textContent = e.target.value || '•••• •••• •••• ••••';
+    });
+
+    cardExpInput.addEventListener('input', (e) => {
+      let v = e.target.value.replace(/\D/g, '').slice(0, 4);
+      if (v.length > 2) v = v.slice(0, 2) + '/' + v.slice(2);
+      e.target.value = v;
+      document.getElementById('cardVisualExp').textContent = v || 'MM/AA';
+    });
+
+    /* Payment method switcher */
+    document.querySelectorAll('.pm-chip').forEach(chip => {
+      chip.addEventListener('click', () => {
+        document.querySelectorAll('.pm-chip').forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        activePM = chip.dataset.pm;
+        document.getElementById('pmCard').style.display = activePM === 'card' ? 'block' : 'none';
+        document.getElementById('pmPaypal').style.display = activePM === 'paypal' ? 'block' : 'none';
+        document.getElementById('pmTransfer').style.display = activePM === 'transfer' ? 'block' : 'none';
+      });
+    });
+
+    /* Confirm Payment Simulation */
+    document.getElementById('confirmPayBtn').addEventListener('click', () => {
+      const emailField = document.getElementById('buyerEmail');
+      if (!emailField.value || !emailField.value.includes('@')) {
+        emailField.focus();
+        showToast('⚠️ Por favor ingresa un correo válido para tu acceso');
+        return;
+      }
+
+      if (activePM === 'card') {
+        const num = cardNumberInput.value.replace(/\s/g, '');
+        if (num.length < 12) {
+          cardNumberInput.focus();
+          showToast('⚠️ Ingresa un número de tarjeta válido');
+          return;
+        }
+      }
+
+      document.getElementById('payForm').classList.remove('open');
+      document.getElementById('successView').classList.add('open');
+      cart = [];
+      renderCourses();
+      triggerCartBadgeBounce();
+      showToast('🎉 ¡Felicidades! Tu inscripción ha sido completada con éxito.');
+    });
+
+    document.getElementById('closeSuccessBtn').addEventListener('click', () => {
+      document.getElementById('successView').classList.remove('open');
+      closeCart();
+    });
+
+    /* ==========================================================================
+       Interactive Pricing Toggle (Monthly vs Annual)
+       ========================================================================== */
+    const billingToggle = document.getElementById('billingToggle');
+    let isAnnualBilling = false;
+
+    function setBilling(annual) {
+      isAnnualBilling = annual;
+      document.getElementById('pillMonthly').classList.toggle('active', !annual);
+      document.getElementById('pillAnnual').classList.toggle('active', annual);
+
+      const plusPrice = document.getElementById('plusPrice');
+      const plusPeriod = document.getElementById('plusPeriod');
+
+      if (annual) {
+        plusPrice.textContent = '$12.42';
+        plusPeriod.textContent = '/ mes (facturado anualmente $149)';
+      } else {
+        plusPrice.textContent = '$19.99';
+        plusPeriod.textContent = '/ mes';
+      }
+    }
+
+    billingToggle.addEventListener('click', () => {
+      setBilling(!isAnnualBilling);
+    });
+
+    document.getElementById('subscribePlusBtn').addEventListener('click', () => {
+      if (isAnnualBilling) {
+        addPlanToCart('LearnyHub Plus (Anual)', 149);
+      } else {
+        addPlanToCart('LearnyHub Plus (Mensual)', 19.99);
+      }
+    });
+
+    document.getElementById('subscribeAnnualBtn').addEventListener('click', () => {
+      addPlanToCart('LearnyHub Membresía Anual VIP', 149);
+    });
+
+    /* ==========================================================================
+       Interactive Certificate Verifier
+       ========================================================================== */
+    const CERT_DATABASE = {
+      'LH-2026-MARKETING': { name: 'Camila Restrepo Martínez', course: 'Marketing Digital & Publicidad en Meta Ads' },
+      'LH-7741-PYTHON': { name: 'Carlos Andrés Benítez', course: 'Programación desde Cero con Python & IA' },
+      'LH-9932-EXCEL': { name: 'Marcela Viviana Rodríguez', course: 'Excel Avanzado y Business Intelligence' }
+    };
+
+    function loadCertSample(code) {
+      document.getElementById('certCodeInput').value = code;
+      verifyCertificate();
+    }
+
+    function verifyCertificate() {
+      const code = document.getElementById('certCodeInput').value.trim().toUpperCase();
+      const cert = CERT_DATABASE[code];
+      const preview = document.getElementById('certPreviewCard');
+
+      if (cert) {
+        document.getElementById('certStudentName').textContent = cert.name;
+        document.getElementById('certCourseTitle').textContent = cert.course;
+        document.getElementById('certDisplayId').textContent = code;
+        preview.style.transform = 'scale(1.02)';
+        setTimeout(() => preview.style.transform = 'scale(1)', 200);
+        showToast(`✅ Certificado de ${cert.name} autenticado`);
+      } else {
+        showToast('⚠️ Código no encontrado. Prueba con LH-2026-MARKETING');
+      }
+    }
+
+    document.getElementById('verifyCertBtn').addEventListener('click', verifyCertificate);
+
+    /* ==========================================================================
+       Interactive FAQ Accordion
+       ========================================================================== */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.parentElement;
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+        if (!isOpen) {
+          item.classList.add('open');
+        }
+      });
+    });
+
+    /* ==========================================================================
+       Mobile Navigation Drawer
+       ========================================================================== */
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+    const closeMobileDrawerBtn = document.getElementById('closeMobileDrawerBtn');
+
+    mobileMenuBtn.addEventListener('click', () => mobileDrawer.classList.add('open'));
+    closeMobileDrawerBtn.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => mobileDrawer.classList.remove('open'));
+    });
+
+    /* ==========================================================================
+       Toast Notification System
+       ========================================================================== */
+    function showToast(message) {
+      const container = document.getElementById('toastContainer');
+      const toast = document.createElement('div');
+      toast.className = 'toast show';
+      toast.innerHTML = `<span>${message}</span>`;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.classList.remove('show');
+        setTimeout(() => toast.remove(), 300);
+      }, 3500);
+    }
+
+    /* ==========================================================================
+       Back to Top Button & Scroll Watcher
+       ========================================================================== */
+    const backToTopBtn = document.getElementById('backToTopBtn');
+    const mainHeader = document.getElementById('mainHeader');
+
+    window.addEventListener('scroll', () => {
+      const scrollY = window.scrollY;
+      if (scrollY > 300) {
+        backToTopBtn.classList.add('visible');
+      } else {
+        backToTopBtn.classList.remove('visible');
+      }
+
+      if (scrollY > 50) {
+        mainHeader.classList.add('scrolled');
+      } else {
+        mainHeader.classList.remove('scrolled');
+      }
+    });
+
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    function scrollToCatalog() {
+      document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    /* URL Category param parsing */
+    (function applyCategoryFromURL() {
+      const params = new URLSearchParams(window.location.search);
+      const cat = params.get('cat');
+      if (cat) {
+        filterBy(cat);
+      }
+    })();
+
+    // Initial render
+    renderCourses();
+    renderCart();
+  </script>
+</body>
+
+</html>

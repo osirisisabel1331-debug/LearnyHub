@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trabaja con Nosotros — Carreras en LearnyHub</title>
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header id="mainHeader">
+    <div class="wrap nav">
+      <a href="index.html" class="brand-logo-container" id="brandLogo">
+        <div class="brand-logo-mark" id="logoIconMark">
+          <span class="pulse-ring"></span>
+          <svg class="logo-svg" viewBox="0 0 100 100" fill="none">
+            <polygon points="50,18 82,34 50,48 18,34" fill="#4F46E5"/>
+            <path d="M26,42 L38,48 L38,72 L50,78 L50,86 L26,74 Z" fill="#2563EB"/>
+            <path d="M74,42 L62,48 L62,72 L50,78 L50,86 L74,74 Z" fill="#1E40AF"/>
+            <path d="M42,58 L58,58 L58,66 L42,66 Z" fill="#F59E0B"/>
+            <circle cx="50" cy="28" r="4" fill="#F59E0B"/>
+          </svg>
+        </div>
+        <div class="brand-logo-text">
+          <span class="brand-title">Learny<span class="gradient-hub">Hub</span> <span class="brand-badge">CAREERS</span></span>
+          <span class="brand-subtitle">Únete al Equipo</span>
+        </div>
+      </a>
+
+      <nav class="links">
+        <a href="index.html#catalogo">Cursos</a>
+        <a href="index.html#como-funciona">Metodología</a>
+        <a href="index.html#precios">Planes</a>
+        <a href="trabaja-con-nosotros.html" class="active">Vacantes</a>
+        <a href="contacto.html">Contacto</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Cambiar tema">
+          <span id="themeIcon">🌙</span>
+        </button>
+        <a href="index.html#catalogo" class="btn btn-sm btn-primary">Ver cursos</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-header" style="background:var(--surface-alt); padding:72px 0 48px; border-bottom:1px solid var(--border);">
+    <div class="wrap">
+      <span class="path-badge">Cultura & Talento</span>
+      <h1 style="margin-top:14px; font-size:clamp(2.2rem, 4vw, 3rem);">Construye el futuro de la educación online en Latinoamérica.</h1>
+      <p style="color:var(--text-muted); max-width:64ch; font-size:1.1rem; margin-top:14px;">
+        En LearnyHub trabajamos de forma 100% remota con un equipo enfocado en impacto real. Cada persona que se suma transforma directamente la carrera de miles de personas.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <!-- Filter Chips for Jobs -->
+      <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; margin-bottom:32px;">
+        <div class="filters" id="jobFilters">
+          <button class="filter-chip active" data-dept="all">Todas las vacantes</button>
+          <button class="filter-chip" data-dept="rrhh">Recursos Humanos</button>
+          <button class="filter-chip" data-dept="finanzas">Finanzas</button>
+          <button class="filter-chip" data-dept="marketing">Marketing</button>
+          <button class="filter-chip" data-dept="operaciones">Operaciones & Producto</button>
+        </div>
+        <span style="font-family:var(--font-mono); font-size:0.85rem; color:var(--text-soft);" id="jobCountLabel">8 vacantes abiertas</span>
+      </div>
+
+      <!-- Job List -->
+      <div class="job-list" id="jobList" style="display:flex; flex-direction:column; gap:14px;">
+        
+        <!-- RRHH -->
+        <div class="job-card-item" data-dept="rrhh" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem;">Recursos Humanos</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Coordinador(a) de Capacitación y Cultura</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Tiempo completo · Latinoamérica</span>
+          </div>
+          <a href="contacto.html?vacante=Coordinador+de+Capacitacion" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <div class="job-card-item" data-dept="rrhh" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem;">Recursos Humanos</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Especialista en Reclutamiento de Instructores</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Medio tiempo · Flexibilidad de horarios</span>
+          </div>
+          <a href="contacto.html?vacante=Especialista+Reclutamiento" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <!-- Finanzas -->
+        <div class="job-card-item" data-dept="finanzas" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--accent-light); color:var(--accent-hover);">Finanzas</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Analista de Cobranza y Pasarelas de Pago</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Tiempo completo · Experiencia en Stripe / PayPal</span>
+          </div>
+          <a href="contacto.html?vacante=Analista+de+Cobranza" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <div class="job-card-item" data-dept="finanzas" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--accent-light); color:var(--accent-hover);">Finanzas</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Contador(a) General Corporativo</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Ciudad de Panamá · Híbrido (2 días oficina / 3 remoto)</span>
+          </div>
+          <a href="contacto.html?vacante=Contador+General" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <!-- Marketing -->
+        <div class="job-card-item" data-dept="marketing" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--primary-light); color:var(--primary);">Marketing</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Especialista en Pauta Digital (Meta Ads & TikTok)</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Tiempo completo · Presupuestos de escala</span>
+          </div>
+          <a href="contacto.html?vacante=Especialista+Pauta+Digital" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <div class="job-card-item" data-dept="marketing" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--primary-light); color:var(--primary);">Marketing</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Community Manager & Creador(a) de Contenido</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Tiempo completo · Pasión por educación tech</span>
+          </div>
+          <a href="contacto.html?vacante=Community+Manager" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <div class="job-card-item" data-dept="marketing" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--primary-light); color:var(--primary);">Marketing</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Diseñador(a) Gráfico Publicitario</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Freelance / Por proyecto</span>
+          </div>
+          <a href="contacto.html?vacante=Diseñador+Grafico" class="btn btn-outline">Postularme 🚀</a>
+        </div>
+
+        <!-- Operaciones -->
+        <div class="job-card-item" data-dept="operaciones" style="background:var(--surface); border:1px solid var(--border); border-radius:var(--radius-md); padding:24px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; box-shadow:var(--shadow-sm); transition:var(--transition);">
+          <div>
+            <span class="path-badge" style="font-size:0.7rem; background:var(--success-light); color:var(--success);">Operaciones</span>
+            <h3 style="font-size:1.18rem; margin:6px 0 4px;">Instructor(a) Freelance — Múltiples Especialidades</h3>
+            <span style="font-size:0.85rem; color:var(--text-soft);">Remoto · Regalías por venta + Pago por producción</span>
+          </div>
+          <a href="contacto.html?vacante=Instructor+Freelance" class="btn btn-primary">Postular como Instructor 🎓</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site">
+    <div class="wrap footer-grid">
+      <div>
+        <a href="index.html" class="brand-logo-container" style="padding:0; margin-bottom:12px;">
+          <div class="brand-logo-mark" style="width:36px; height:36px;">
+            <svg class="logo-svg" viewBox="0 0 100 100" fill="none">
+              <polygon points="50,18 82,34 50,48 18,34" fill="#6366F1"/>
+              <path d="M26,42 L38,48 L38,72 L50,78 L50,86 L26,74 Z" fill="#3B82F6"/>
+              <path d="M74,42 L62,48 L62,72 L50,78 L50,86 L74,74 Z" fill="#1E40AF"/>
+              <circle cx="50" cy="30" r="4" fill="#F59E0B"/>
+            </svg>
+          </div>
+          <div class="brand-logo-text">
+            <span class="brand-title" style="color:#FFFFFF; font-size:1.3rem;">Learny<span class="gradient-hub">Hub</span></span>
+          </div>
+        </a>
+        <p style="color:#94A3B8; font-size:0.88rem; max-width:32ch; margin-top:8px;">
+          Educación en línea práctica y accesible para que desarrolles habilidades profesionales reales sin pausar tu vida.
+        </p>
+      </div>
+
+      <div>
+        <h4>Cursos</h4>
+        <ul>
+          <li><a href="index.html#catalogo">Tecnología & Código</a></li>
+          <li><a href="index.html#catalogo">Negocios & Marketing</a></li>
+          <li><a href="index.html#catalogo">Diseño & Creatividad</a></li>
+          <li><a href="index.html#catalogo">Idiomas para el Trabajo</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="index.html#nosotros">Sobre Nosotros</a></li>
+          <li><a href="index.html#precios">Planes y Tarifas</a></li>
+          <li><a href="trabaja-con-nosotros.html">Trabaja con nosotros</a></li>
+          <li><a href="contacto.html">Contacto y Soporte</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="terminos.html">Términos de uso</a></li>
+          <li><a href="privacidad.html">Privacidad</a></li>
+          <li><a href="reembolsos.html">Política de reembolsos</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wrap footer-bottom">
+      <span>© 2026 LearnyHub Global Inc. Todos los derechos reservados.</span>
+      <span>Panamá · <a href="mailto:contacto@learnyhub.com" style="color:#CBD5E1;">contacto@learnyhub.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle
+    const themeToggleBtn = document.getElementById('themeToggleBtn');
+    const themeIcon = document.getElementById('themeIcon');
+    const savedTheme = localStorage.getItem('learny_theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    themeIcon.textContent = savedTheme === 'dark' ? '☀️' : '🌙';
+
+    themeToggleBtn.addEventListener('click', () => {
+      const current = document.documentElement.getAttribute('data-theme') || 'light';
+      const newTheme = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', newTheme);
+      localStorage.setItem('learny_theme', newTheme);
+      themeIcon.textContent = newTheme === 'dark' ? '☀️' : '🌙';
+    });
+
+    // Interactive Job Filtering
+    const jobCards = document.querySelectorAll('.job-card-item');
+    const filterChips = document.querySelectorAll('#jobFilters .filter-chip');
+    const jobCountLabel = document.getElementById('jobCountLabel');
+
+    filterChips.forEach(chip => {
+      chip.addEventListener('click', () => {
+        filterChips.forEach(c => c.classList.remove('active'));
+        chip.classList.add('active');
+        const dept = chip.dataset.dept;
+        let count = 0;
+
+        jobCards.forEach(card => {
+          if (dept === 'all' || card.dataset.dept === dept) {
+            card.style.display = 'flex';
+            count++;
+          } else {
+            card.style.display = 'none';
+          }
+        });
+
+        jobCountLabel.textContent = `${count} vacantes disponibles`;
+      });
+    });
+  </script>
+</body>
+</html>
